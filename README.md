@@ -76,7 +76,7 @@ git clone https://github.com/yourusername/ShoppingApp.git
 
 ## 📸 Screenshots
 
-_Add screenshots of the application here._
+<img width="822" height="375" alt="git-screenshot" src="https://github.com/user-attachments/assets/0bae7036-5952-4a4b-a964-eb4f04362d33" />
 
 ---
 
